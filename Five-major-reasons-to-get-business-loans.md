@@ -18,4 +18,4 @@ Inventory is another reason to get a business loan. Sometimes small businesses g
 
 ## Final Words
 
-Things aren’t as bad as they sound. [Small business loans](https://www.lendzi.com/articles/sba-loan/) are a great way for businesses to expand and reach their business goals only if used right. It is important that you consider the risks associated with these loans before you enter into a contract. The better you understand the contract, the more careful you will be with the loaned money and will use it wisely. 
+Things aren’t as bad as they sound. [Small business loans](https://www.lendzi.com/startup-business-loans/) are a great way for businesses to expand and reach their business goals only if used right. It is important that you consider the risks associated with these loans before you enter into a contract. The better you understand the contract, the more careful you will be with the loaned money and will use it wisely. 
